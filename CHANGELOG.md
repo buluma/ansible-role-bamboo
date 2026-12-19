@@ -6,6 +6,10 @@
 
 **Merged pull requests:**
 
+- Stop Release Drafter running on Dependabot and Renovate branch pushes [\#44](https://github.com/buluma/ansible-role-bamboo/pull/44) ([buluma](https://github.com/buluma))
+- chore\(deps\): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 [\#42](https://github.com/buluma/ansible-role-bamboo/pull/42) ([dependabot[bot]](https://github.com/apps/dependabot))
+- chore\(deps\): bump ansible/ansible-lint from 26.11.0 to 26.11.1 [\#41](https://github.com/buluma/ansible-role-bamboo/pull/41) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Update CHANGELOG.md [\#40](https://github.com/buluma/ansible-role-bamboo/pull/40) ([github-actions[bot]](https://github.com/apps/github-actions))
 - Regenerate files with ansible-generator [\#39](https://github.com/buluma/ansible-role-bamboo/pull/39) ([buluma](https://github.com/buluma))
 
 ## [v26.11.0](https://github.com/buluma/ansible-role-bamboo/tree/v26.11.0) (2026-11-22)
